@@ -1,0 +1,4 @@
+interface:
+  display_name: "Image To Icon"
+  short_description: "Create static icon images from references"
+  default_prompt: "Use $image-to-icon to create transparent icon image assets from this reference design and place them in the app."
